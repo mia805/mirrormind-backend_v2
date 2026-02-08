@@ -37,6 +37,9 @@ app.use('/api/contact', require('./routes/contact'));
 
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
+app.get('/', (req, res) => {
+  res.send('MirrorMind backend is running ✅');
+});
 
 const PORT = process.env.PORT || 5000;
 
