@@ -1,0 +1,6 @@
+{
+  "mongodbUri": "mongodb+srv://mirrormind_user:3b1CChgbnWAjYbZN@mirrormindcluster.acfglc3.mongodb.net/mirrormind?appName=MirrorMindCluster",
+  "jwtSecret": "MySecretTokenForMirrorMind",
+  "openaiApiKey": "REPLACE_IN_ENV"
+
+}
